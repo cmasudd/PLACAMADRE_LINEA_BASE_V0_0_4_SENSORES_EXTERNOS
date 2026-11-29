@@ -19,10 +19,28 @@ Los datos recolectados se almacenan de manera robusta en una tarjeta SD en forma
 - Almacenamiento local mediante interfaz SPI a tarjeta SD.
 - Máquina de estados para reintento de envío en caso de fallas de la red eléctrica o celular.
 
-## Licencia
-Este proyecto se distribuye bajo la licencia **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
-Para más información, consulta el archivo [LICENSE](LICENSE) incluido en este repositorio.
 
-## Descargo de Responsabilidad / Disclaimer
-> [!WARNING]
-> Este código y hardware asociados se ofrecen **"tal cual" ("as is")**, sin garantías de ningún tipo, explícitas o implícitas, incluyendo pero no limitado a garantías de comerciabilidad o idoneidad para un propósito particular. El usuario utiliza este software y sus diagramas bajo su **propio riesgo**. El autor (Alejandro Rebolledo) no se hace responsable por ninguna pérdida de datos, daños a equipos o cualquier otro tipo de incidente derivado del uso o modificación de este código.
+## Licenciamiento propuesto — en revisión
+
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
+
+El archivo [`LICENSE`](LICENSE) existente (CC BY-NC 4.0) no se modifica y sigue
+vigente mientras la revisión no concluya.
+
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
+
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
